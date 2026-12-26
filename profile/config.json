@@ -1,0 +1,177 @@
+{
+  "username": "hian699",
+  "name": "HIAN",
+  "fullName": "Dương Nhật Anh",
+  "role": "Full-stack, Rust & 3D game developer crafting web apps, native readers & self-hosted systems.",
+  "location": "Can Tho, Vietnam",
+  "motto": "Code. Learn. Build. Repeat.",
+  "avatar": "profile/avatar.png",
+  "about": [
+    {
+      "message": "feat(hientruyen): building Hiên Truyện — Next.js web, Rust backend & GPUI mobile client",
+      "date": "today"
+    },
+    {
+      "message": "chore(workflow): shipping faster with Claude Code, Antigravity, T3 Code & dbx",
+      "date": "this week"
+    },
+    {
+      "message": "feat(projects): shipped Borrowed Shapes 3D co-op game & VH_Launcher",
+      "date": "last month"
+    },
+    {
+      "message": "init(homelab): started full-stack, Rust, Unity & Proxmox VE self-hosting",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "React", "icon": "react" },
+    { "name": "NestJS", "icon": "nestjs" },
+    { "name": "Rust", "icon": "rust" },
+    { "name": "C#", "icon": "csharp" },
+    { "name": "Unity", "icon": "unity" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Proxmox", "icon": "proxmox" },
+    { "name": "Tauri", "icon": "tauri" },
+    { "name": "Claude", "icon": "claude" },
+    { "name": "Antigravity", "icon": "antigravity" },
+    { "name": "T3 Code", "icon": "t3code" },
+    { "name": "dbx", "icon": "dbx" }
+  ],
+  "projects": [
+    {
+      "name": "Hiên Truyện",
+      "slug": "hien-truyen",
+      "stealth": true,
+      "url": "https://hientruyen.online",
+      "description": "Private multi-platform manga ecosystem: Next.js (mangam-web), Rust + Axum + SQLx (mangam-backend-rs), and GPUI + gpui-kit + gpui-ios (mangam-app-client).",
+      "language": "Rust",
+      "tags": ["private", "mangam", "gpui"]
+    },
+    {
+      "name": "Borrowed Shapes",
+      "slug": "borrowed-shapes",
+      "stealth": false,
+      "url": "https://github.com/hian699/SEP490_Borrowed_Shapes_Web",
+      "description": "3D multiplayer co-op puzzle-platformer built in Unity 6 paired with a Next.js & NestJS web hub.",
+      "language": "C#",
+      "tags": ["unity", "multiplayer", "nextjs"]
+    },
+    {
+      "name": "VH_Launcher",
+      "slug": "vh-launcher",
+      "stealth": false,
+      "url": "https://github.com/hian699/GekkaHimaVH_Launcher",
+      "description": "Frameless Tauri desktop game launcher with automated GitHub Actions release signing.",
+      "language": "Rust",
+      "tags": ["tauri", "desktop", "l10n"]
+    },
+    {
+      "name": "hian-zip-parser",
+      "slug": "hian-zip-parser",
+      "stealth": false,
+      "url": "https://github.com/hian699",
+      "description": "Rust-to-WebAssembly streaming ZIP parser built for fast client-side bulk archive imports.",
+      "language": "Rust",
+      "tags": ["wasm", "rust", "parser"]
+    }
+  ],
+  "links": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "@hian699",
+      "url": "https://github.com/hian699",
+      "icon": "github"
+    },
+    {
+      "id": "facebook",
+      "label": "Facebook",
+      "handle": "Katori.vn2k4",
+      "url": "https://www.facebook.com/Katori.vn2k4/",
+      "icon": "facebook"
+    },
+    {
+      "id": "discord",
+      "label": "Discord",
+      "handle": "457179163162443806",
+      "url": "https://discord.com/users/457179163162443806",
+      "icon": "discord"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": "hianduong699@gmail.com",
+      "url": "mailto:hianduong699@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "extraLinks": {
+    "linkedin": "https://linkedin.com/in/duy-nhat-anh",
+    "portfolio": "https://katorivn.com"
+  },
+  "languageColors": {
+    "light": {
+      "Rust": "#D97B90",
+      "TypeScript": "#3D5FD9",
+      "Go": "#6A82E8",
+      "C#": "#9E8CE8",
+      "JavaScript": "#E2B55A",
+      "Dart": "#5574E8",
+      "Vue": "#7C9BE0",
+      "CSS": "#B693E6",
+      "HTML": "#E88FA5",
+      "Java": "#C97D8F",
+      "Objective-C": "#5B649E",
+      "Swift": "#EC8FA2",
+      "C++": "#5A70C8",
+      "Other": "#A898B5"
+    },
+    "dark": {
+      "Rust": "#F09BB0",
+      "TypeScript": "#7BA0FF",
+      "Go": "#94B3FF",
+      "C#": "#B9A6FF",
+      "JavaScript": "#F6D29B",
+      "Dart": "#8AA8FF",
+      "Vue": "#9BB8F8",
+      "CSS": "#CBB6FF",
+      "HTML": "#F2A5BA",
+      "Java": "#DDA0B2",
+      "Objective-C": "#9AA4DF",
+      "Swift": "#F5A8BA",
+      "C++": "#8BA4F8",
+      "Other": "#8A7FA0"
+    }
+  },
+  "theme": {
+    "light": {
+      "card": "#FFFBF6",
+      "elevated": "#FFF4EC",
+      "border": "#ECDAD5",
+      "text": "#22192E",
+      "secondary": "#76657F",
+      "sapphire": "#3D5FD9",
+      "blush": "#F2A7B8",
+      "sunlight": "#F7D794",
+      "iris": "#9E8CE8",
+      "calendar": ["#F4ECE8", "#E2D6F5", "#A9A2EC", "#5574E8", "#273FA3"]
+    },
+    "dark": {
+      "card": "#131120",
+      "elevated": "#1C1830",
+      "border": "#2E2747",
+      "text": "#FAF4EE",
+      "secondary": "#ABA0BF",
+      "sapphire": "#7BA0FF",
+      "blush": "#F09BB0",
+      "sunlight": "#F6D29B",
+      "iris": "#B9A6FF",
+      "calendar": ["#1F1A30", "#392E61", "#5A52AD", "#6A8FFF", "#B3CCFF"]
+    }
+  }
+}
