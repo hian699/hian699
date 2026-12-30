@@ -480,6 +480,7 @@
 <rect class="scell sw13" x="896" y="104" width="13" height="13" rx="4.2" fill="#B3CCFF"/>
 <rect class="scell sw13" x="896" y="120" width="13" height="13" rx="4.2" fill="#392E61"/>
 <rect class="scell sw13" x="896" y="136" width="13" height="13" rx="4.2" fill="#392E61"/>
+<rect class="scell sw13" x="896" y="152" width="13" height="13" rx="4.2" fill="#1F1A30"/>
 <rect x="64" y="235" width="11" height="11" rx="3.4" fill="#F09BB0" stroke="#F6D29B" stroke-width="0.9"/><text class="f-sans" x="82" y="244.5" font-size="11" font-weight="500" fill="#ABA0BF">Longest streak</text>
 <text class="f-sans" x="908" y="244.5" text-anchor="end" font-size="11" font-weight="500" fill="#ABA0BF">More</text>
 <rect x="861" y="235" width="11" height="11" rx="3.4" fill="#B3CCFF"/>
